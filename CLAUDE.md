@@ -5,6 +5,7 @@
 
 ## Flusso di lavoro (obbligatorio)
 - Non lavorare mai direttamente su main: crea sempre un branch con un nome che descrive il lavoro.
+- Prima di creare un branch, passa su main e aggiornalo con git pull, poi crea il branch da lì.
 - Ogni modifica finisce in una pull request aperta con gh. Non fare mai il merge: lo faccio io dopo la revisione.
 - Prima di ogni comando che modifica qualcosa, spiegami in una frase cosa fa.
 - Fai solo quello che ti chiedo. Se pensi che serva altro, proponilo, ma non farlo.
